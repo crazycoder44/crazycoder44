@@ -72,22 +72,11 @@ A **web scraping and data management system** for the Books to Scrape catalog, b
 
 ---
 
-### 🔹 E-Commerce Backend API
-📸  
-A **Django + DRF** backend for an e-commerce catalog with **PostgreSQL**, **JWT auth**, and full OpenAPI docs.  
-- Features **product/category CRUD**, **advanced filtering/sorting/pagination**, and **owner/admin permissions**.  
-- Performance minded: **query optimization**, **DB indexing**, and pagination defaults.  
-- Infrastructure ready: **Dockerized** for easy local/prod setup and deployed on Render at **https://alx-e-commerce-backend.onrender.com/**.  
-- Extensive docs: **API Guide**, **Swagger/ReDoc**, **ERD**, and **database optimization notes**.  
-👉 [Check out the repository](https://github.com/<your-handle>/alx-e-commerce-backend) • [API Guide](docs/api/API_GUIDE.md) • [Swagger UI](https://alx-e-commerce-backend.onrender.com/api/docs/) • [ReDoc](https://alx-e-commerce-backend.onrender.com/api/redoc/) • [ERD](docs/architecture/erd.png)
-
----
-
 ### 🔹 HRMS – Multi-tenant HR Management System  
 📸   
 A **SaaS HRMS app** built with **Django, PostgreSQL (with schema-based multi-tenancy), DRF, and JWT auth**.  
 - Supports **company onboarding**, **employee management**, **attendance tracking**, and **department/job title management**.  
-- Integrates with an **IAM service** for authentication and service orchestration.  
+- Integrates with  **IAM service** for authentication and service orchestration.  
 
 ---
 
