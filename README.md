@@ -1,7 +1,9 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0b,100:2c2c31&height=200&section=header&text=Vincent%20Okoli&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=SaaS%20%26%20Enterprise%20Systems%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=200&section=header&text=Hi%20there,%20I'm%20Vincent!%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn" />
 </p>
+
+<h3 align="center">SaaS &amp; Enterprise Systems Engineer</h3>
 
 <p align="center">
   <b>I architect, develop, extend and scale SaaS and Enterprise systems that hold up in production.</b>
@@ -100,7 +102,7 @@ A **web scraping and data management system** built with **FastAPI, MongoDB, htt
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=crazycoder44&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0b" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=crazycoder44&show_icons=true&theme=tokyonight" height="160"/>
 </p>
 
 ---
@@ -114,5 +116,5 @@ A **web scraping and data management system** built with **FastAPI, MongoDB, htt
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c2c31,100:0a0a0b&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a5298,100:1e3c72&height=120&section=footer"/>
 </p>
