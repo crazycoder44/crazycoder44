@@ -108,7 +108,7 @@ A **web scraping and data management system** built with **FastAPI, MongoDB, htt
 ## 📬 Get in Touch
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/vincent-okoli-67a983329/)
-- 🌐 [Personal Website](https://sites.google.com/view/vincentokoli/welcome?authuser=0)
+- 🌐 [Personal Website]()
 - 📧 Email: **vokoliofficial@gmail.com**
 
 ---
