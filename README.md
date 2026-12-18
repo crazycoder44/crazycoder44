@@ -17,8 +17,6 @@
 
 ## 🚀 About Me
 
-AI has fundamentally changed the way software is built, and I've had the opportunity to watch and adapt to that evolution, from traditional development to AI-assisted engineering.
-
 I work at the intersection of **modern software engineering, enterprise ERP systems, AI and cloud computing**, building solutions that solve real business problems while keeping **scalability, performance and maintainability** front and center.
 
 - 🏗️ **Core expertise:** backend and full-stack development with **Python, Django, FastAPI** and modern web technologies
